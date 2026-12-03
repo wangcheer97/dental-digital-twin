@@ -41,11 +41,11 @@ function bindToggle(overlay) {
     });
 }
 const metrics = {
-    income: {field: 'income', title: 'Income', description: 'Approx. median household income', source: 'ACS 2018–2022 · Population weighted', format: x => `$${(x / 1000).toFixed(1)}k`, detail: x => `$${x.toLocaleString('en-US', {maximumFractionDigits: 2})}`},
-    poverty: {field: 'poverty', title: 'Poverty', description: 'Population below 150% of poverty level', source: 'SVI 2022 · Population weighted', format: x => `${x.toFixed(1)}%`},
-    aged_65: {field: 'aged_65', title: 'Aged 65+', description: 'Population aged 65 years and older', source: 'SVI 2022 · Population weighted', format: x => `${x.toFixed(1)}%`},
-    uninsured: {field: 'uninsured', title: 'Uninsured', description: 'Population without health insurance', source: 'SVI 2022 · Population weighted', format: x => `${x.toFixed(1)}%`},
-    svi: {field: 'svi', title: 'SVI', description: 'Weighted Texas tract percentile', source: 'SVI 2022 · Population weighted', format: x => x.toFixed(2), detail: x => x.toFixed(3)}
+    income: {field: 'income', title: 'Income', description: 'Approximate median household income', source: 'ACS 2018–2022 · Population-weighted', format: x => `$${(x / 1000).toFixed(1)}k`, detail: x => `$${x.toLocaleString('en-US', {maximumFractionDigits: 2})}`},
+    poverty: {field: 'poverty', title: 'Poverty', description: 'Population below 150% of poverty level', source: 'SVI 2022 · Population-weighted', format: x => `${x.toFixed(1)}%`},
+    aged_65: {field: 'aged_65', title: 'Aged 65+', description: 'Population aged 65 years and older', source: 'SVI 2022 · Population-weighted', format: x => `${x.toFixed(1)}%`},
+    uninsured: {field: 'uninsured', title: 'Uninsured', description: 'Population without health insurance', source: 'SVI 2022 · Population-weighted', format: x => `${x.toFixed(1)}%`},
+    svi: {field: 'svi', title: 'SVI', description: 'Weighted Texas tract percentile', source: 'SVI 2022 · Population-weighted', format: x => x.toFixed(2), detail: x => x.toFixed(3)}
 };
 const densityMetrics = {
     patients: {field: 'patient_count', title: 'Patient density map', description: 'Patient count per community (synthetic)', source: 'Synthetic patient points assigned to communities', format: x => Math.round(x).toString()},
@@ -88,7 +88,7 @@ function renderSurface() {
     }
     if (heat) {
         const facilities = activeSurface.mode === 'facilities';
-        document.getElementById('heatmap-title').textContent = facilities ? 'Facility heatmap' : 'Patient heatmap';
+        document.getElementById('heatmap-title').textContent = facilities ? 'Facility heat map' : 'Patient heat map';
         document.getElementById('heatmap-description').textContent = facilities
             ? `${window.FACILITY_DATA.features.length} dental facility locations`
             : `${window.PATIENT_DATA.features.length.toLocaleString('en-US')} synthetic patient locations`;
@@ -143,9 +143,9 @@ function bindSurfaceMenu(type, title) {
         if (!button.parentElement.contains(event.target)) close();
     }));
 }
-bindSurfaceMenu('density', 'Density Map');
-bindSurfaceMenu('heatmap', 'Heatmap');
-bindSurfaceMenu('socioeconomic', 'Socioeconomic Index Map');
+bindSurfaceMenu('density', 'Density map');
+bindSurfaceMenu('heatmap', 'Heat map');
+bindSurfaceMenu('socioeconomic', 'Socioeconomic index map');
 const heatmapColors = ['interpolate', ['linear'], ['heatmap-density'],
     0, 'rgba(34,12,64,0)', 0.15, '#44206b', 0.4, '#9b367c',
     0.65, '#e96562', 0.85, '#fca85d', 1, '#fcfdbf'];
@@ -223,13 +223,13 @@ map.on('load', () => {
         } else if (feature.layer.id === 'patients-layer') {
             const popup = popupRows(event.lngLat, [
                 ['Name', props.Name], ['Patient ID', props.ID], ['Gender', props.Gender],
-                ['Age', props.Age], ['Occupation', props.Occupation], ['Home Address', props.Address],
-                ['Email', props.Email], ['Phone Number', props.Phone], ['Dental Insurance', props.Insurance],
-                ['Community ID', props.CommunityID], ['Community Officers', 'TAMU'], ['Eating Habits', props.EatingHabits]
+                ['Age', props.Age], ['Occupation', props.Occupation], ['Home address', props.Address],
+                ['Email', props.Email], ['Phone number', props.Phone], ['Dental insurance', props.Insurance],
+                ['Community ID', props.CommunityID], ['Community officers', 'TAMU'], ['Eating habits', props.EatingHabits]
             ]);
             const links = document.createElement('div');
-            const xray = document.createElement('a'); xray.href = 'images/x-ray.png'; xray.target = '_blank'; xray.rel = 'noopener'; xray.textContent = 'X-Rays';
-            const entrance = document.createElement('button'); entrance.type = 'button'; entrance.textContent = 'Patient System'; entrance.addEventListener('click', () => {showPage('page2'); popup.remove();});
+            const xray = document.createElement('a'); xray.href = 'images/x-ray.png'; xray.target = '_blank'; xray.rel = 'noopener'; xray.textContent = 'X-rays';
+            const entrance = document.createElement('button'); entrance.type = 'button'; entrance.textContent = 'Patient system'; entrance.addEventListener('click', () => {showPage('page2'); popup.remove();});
             links.append(xray, document.createTextNode(' · '), entrance);
             popup.getElement().querySelector('.mapboxgl-popup-content').append(links);
         } else {

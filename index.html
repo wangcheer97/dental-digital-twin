@@ -42,10 +42,10 @@
   
   <!-- 导航按钮 -->
   <div class="nav-container">   
-    <button class="tab-btn active" onclick="showPage('page1')">Community System</button>
-    <button class="tab-btn" onclick="showPage('page2')">Patient System</button>
+    <button class="tab-btn active" onclick="showPage('page1')">Community system</button>
+    <button class="tab-btn" onclick="showPage('page2')">Patient system</button>
     <div class="synthetic-note" title="Patient records, patient shares and chart series are synthetic. Community context: ACS/SVI 2022."><i class="fas fa-circle-info"></i> Synthetic patients · Community indicators: ACS/SVI 2022</div>
-    <div class="nav-title" style="margin-right: 20px;">Dental Digital Twin Prototype</div>     
+    <div class="nav-title" style="margin-right: 20px;">Dental digital twin prototype</div>     
   </div>
 
   <!-- 内容区域 -->
@@ -54,15 +54,15 @@
       <div class="container">
         <div class="sidebar">
           <!-- <div class="control-group"> -->
-          <label style="font-size: 14px;"><b>Ⅰ.Patient Number Real-time Monitoring</b></label>
+          <label style="font-size: 14px;"><b>Ⅰ. Patient number real-time monitoring</b></label>
             <div class="left-panel">
               <div id="chartContainer" style="width: 100%; height: 150px; margin: auto;"></div>
             </div>
-          <label style="font-size: 14px;"><b>Ⅱ.Dental Patient Historical Changes</b></label>
+          <label style="font-size: 14px;"><b>Ⅱ. Dental patient historical changes</b></label>
             <div class="left-panel2">
               <div id="lineChart" style="width: 100%; height: 150px; margin: auto;"></div>
             </div>
-          <label style="font-size: 14px;"><b>Ⅲ.Dental Related Index in Communities</b></label>
+          <label style="font-size: 14px;"><b>Ⅲ. Dental-related indices in communities</b></label>
               <div class="table-container">
                 <table class="index-table" aria-label="Community contextual indicators from ACS and SVI 2022; patient shares are synthetic">
                   <colgroup>
@@ -105,7 +105,7 @@
               <div class="legend-description" id="surface-source"></div>
             </div>
             <div id="legend-heatmap" hidden>
-              <div class="legend-subtitle" id="heatmap-title">Patient heatmap</div>
+              <div class="legend-subtitle" id="heatmap-title">Patient heat map</div>
               <div class="heatmap-gradient"></div>
               <div class="heatmap-scale"><span>Low</span><span>High</span></div>
               <div class="legend-description" id="heatmap-description"></div>
@@ -114,16 +114,16 @@
           </aside>
           <div class="toolbar">
             <button class="btn" id="btn-patient"  >
-                <i class="fas fa-user-injured"></i><b>Dental Patient</b> 
+                <i class="fas fa-user-injured"></i><b>Dental patient</b> 
             </button>
             <button class="btn" id="btn-medical">
-                <i class="fas fa-hospital"></i> <b>Dental Facility</b>
+                <i class="fas fa-hospital"></i> <b>Dental facility</b>
             </button>
             <div class="map-menu-control">
               <button type="button" class="btn" id="density-mode" aria-haspopup="menu" aria-expanded="false" aria-controls="density-menu" disabled>
-                <i class="fas fa-chart-area"></i><b>Density Map</b><i class="fas fa-chevron-down heatmap-chevron"></i>
+                <i class="fas fa-chart-area"></i><b>Density map</b><i class="fas fa-chevron-down heatmap-chevron"></i>
               </button>
-              <div id="density-menu" class="map-layer-menu" role="menu" aria-label="Density Map" hidden>
+              <div id="density-menu" class="map-layer-menu" role="menu" aria-label="Density map" hidden>
                 <button type="button" role="menuitemradio" aria-checked="false" data-mode="off">Off</button>
                 <button type="button" role="menuitemradio" aria-checked="true" data-mode="patients">Patients</button>
                 <button type="button" role="menuitemradio" aria-checked="false" data-mode="facilities">Facilities</button>
@@ -131,9 +131,9 @@
             </div>
             <div class="map-menu-control">
               <button type="button" class="btn" id="heatmap-mode" aria-haspopup="menu" aria-expanded="false" aria-controls="heatmap-menu" disabled>
-                <i class="fas fa-fire"></i><b>Heatmap</b><i class="fas fa-chevron-down heatmap-chevron"></i>
+                <i class="fas fa-fire"></i><b>Heat map</b><i class="fas fa-chevron-down heatmap-chevron"></i>
               </button>
-              <div id="heatmap-menu" class="map-layer-menu" role="menu" aria-label="Heatmap" hidden>
+              <div id="heatmap-menu" class="map-layer-menu" role="menu" aria-label="Heat map" hidden>
                 <button type="button" role="menuitemradio" aria-checked="true" data-mode="off">Off</button>
                 <button type="button" role="menuitemradio" aria-checked="false" data-mode="patients">Patients</button>
                 <button type="button" role="menuitemradio" aria-checked="false" data-mode="facilities">Facilities</button>
@@ -141,9 +141,9 @@
             </div>
             <div class="map-menu-control">
               <button type="button" class="btn" id="socioeconomic-mode" aria-haspopup="menu" aria-expanded="false" aria-controls="socioeconomic-menu" disabled>
-                <i class="fas fa-layer-group"></i><b>Socioeconomic Index Map</b><i class="fas fa-chevron-down heatmap-chevron"></i>
+                <i class="fas fa-layer-group"></i><b>Socioeconomic index map</b><i class="fas fa-chevron-down heatmap-chevron"></i>
               </button>
-              <div id="socioeconomic-menu" class="map-layer-menu" role="menu" aria-label="Socioeconomic Index Map" hidden>
+              <div id="socioeconomic-menu" class="map-layer-menu" role="menu" aria-label="Socioeconomic index map" hidden>
                 <button type="button" role="menuitemradio" aria-checked="true" data-mode="off">Off</button>
                 <button type="button" role="menuitemradio" aria-checked="false" data-mode="income">Income</button>
                 <button type="button" role="menuitemradio" aria-checked="false" data-mode="poverty">Poverty</button>
@@ -154,7 +154,7 @@
             </div>
                 <!-- 搜索框 -->
             <div id="search-container">
-              <input type="text" id="search-box" placeholder="Input Patient ID">
+              <input type="text" id="search-box" placeholder="Input patient ID">
               <button id="search-btn"><b>Search</b></button>
             </div>
           </div>
@@ -166,7 +166,7 @@
     <div id="page2" class="content">
       <div class="container">
         <div class="sidebar">
-            <label style="font-size: 14px;"><b>Ⅰ.Patient Medical Information Summary</b></label>
+            <label style="font-size: 14px;"><b>Ⅰ. Patient medical information summary</b></label>
             <div class="left-panelnew">
               <div class="table-container" style="width: 100%; height: 100%;">
                 <table class="patient-summary" style="table-layout: fixed;" aria-label="Synthetic patient medical information">
@@ -175,22 +175,22 @@
                     <tr><th scope="row">Age</th><td>33</td></tr>
                     <tr><th scope="row">Gender</th><td>Male</td></tr>
                     <tr><th scope="row">Community</th><td>Com3</td></tr>
-                    <tr><th scope="row">Community Officer</th><td>TAMU</td></tr>
+                    <tr><th scope="row">Community officer</th><td>TAMU</td></tr>
                     <tr><th scope="row">Occupation</th><td>Software Engineer II</td></tr>
-                    <tr><th scope="row">Dental Disease Type</th><td>Dental caries</td></tr>
-                    <tr><th scope="row">Dental Insurance</th><td>No</td></tr>
-                    <tr><th scope="row">Eating Habits</th><td>High-sugar diet</td></tr>
+                    <tr><th scope="row">Dental disease type</th><td>Dental caries</td></tr>
+                    <tr><th scope="row">Dental insurance</th><td>No</td></tr>
+                    <tr><th scope="row">Eating habits</th><td>High-sugar diet</td></tr>
                 </table>
               </div>  
             </div>
-            <label style="font-size: 14px;"><b>Ⅱ.Dental Health Condition Monitoring</b></label>
+            <label style="font-size: 14px;"><b>Ⅱ. Dental health condition monitoring</b></label>
               <div class="left-panel22 monitoring-panel">
                 <div class="health-monitor" aria-label="Synthetic dental health scores: latest score 70, FAIR">
                   <div id="health-chart" role="img" aria-label="Dental health scores from November 2024 to March 2025, on a scale of 0 to 100"></div>
-                  <div class="health-score"><strong id="health-latest"></strong><div><span>Dental Health<br>Condition Score</span><b id="health-grade"></b></div></div>
+                  <div class="health-score"><strong id="health-latest"></strong><div><span>Dental health<br>condition score</span><b id="health-grade"></b></div></div>
                 </div>
               </div>
-            <label style="font-size: 14px;"><b>Ⅲ.Dental Post-Treatment and Simulation</b></label>
+            <label style="font-size: 14px;"><b>Ⅲ. Dental post-treatment and simulation</b></label>
               <div class="left-panel22 simulation-panel">
                 <img class="pic" src="images/Rectangle 1.png">
               </div>
